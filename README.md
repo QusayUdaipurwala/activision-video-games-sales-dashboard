@@ -110,7 +110,7 @@ Six visualisations were developed using Excel PivotCharts and other charting fea
 
 ### 8.2 Yearly Global Sales Trend
 
-![Yearly Sales](Screenshots/Yearly Global Sales Trend.png)
+![Yearly Sales](Screenshots/activision-video-games-sales-dashboard.png)
 
 **Objective:** Examine how video game sales have changed over the years.
 
