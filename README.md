@@ -92,7 +92,7 @@ Six KPIs were created using Excel PivotTables to provide a consolidated overview
 
 ### KPI Dashboard
 
-![KPI Overview](Screenshots/KPI's.png)
+![KPI Overview](Screenshots/KPI.png)
 
 These KPIs provide a quick overview of regional sales contributions, total global sales, and the number of game records included in the analysis.
 
@@ -102,7 +102,7 @@ Six visualisations were developed using Excel PivotCharts and other charting fea
 
 ### 8.1 Global Sales Across Different Platforms
 
-![Platform Sales](Screenshots/Global Sales Across Different Platforms.png)
+![Platform Sales](Screenshots/Column.png)
 
 **Objective:** Identify which gaming platforms have generated the highest global sales.
 
@@ -110,7 +110,7 @@ Six visualisations were developed using Excel PivotCharts and other charting fea
 
 ### 8.2 Yearly Global Sales Trend
 
-![Yearly Sales](Screenshots/activision-video-games-sales-dashboard.png)
+![Yearly Sales](Screenshots/Line.png)
 
 **Objective:** Examine how video game sales have changed over the years.
 
@@ -118,7 +118,7 @@ Six visualisations were developed using Excel PivotCharts and other charting fea
 
 ### 8.3 Regional Global Sales Contribution
 
-![Regional Sales](Screenshots/Region Sales Contribution.png)
+![Regional Sales](Screenshots/Pie.png)
 
 **Objective:** Understand the geographical distribution of video game sales.
 
@@ -128,7 +128,7 @@ It provides a visual representation of how global video game sales are distribut
 
 ### 8.4 Top 10 Games by Global Sales
 
-![Top 10 Games](Screenshots/Top 10 Games.png)
+![Top 10 Games](Screenshots/Bar.png)
 
 **Objective:** Identify the ten best-selling video game titles in the dataset.
 
@@ -138,7 +138,7 @@ Sales across different platforms are aggregated for each game title to calculate
 
 ### 8.5 Global Sales Distribution by Genre
 
-![Genre Sales](Screenshots/Global Sales Distribution by Genre.png)
+![Genre Sales](Screenshots/Heatmap.png)
 
 **Objective:** Identify which video game genres contribute the most to global sales.
 
@@ -148,7 +148,7 @@ The size of each rectangle corresponds to the sales value of its respective genr
 
 ### 8.6 Distribution of Global Sales Across Individual Games
 
-![Sales Distribution](Screenshots/Frequency Distribution of Unique Games.png)
+![Sales Distribution](Screenshots/Histogram.png)
 
 **Objective:** Understand how global sales are distributed across individual video game titles.
 
