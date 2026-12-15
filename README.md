@@ -6,7 +6,9 @@ This project focuses on analysing historical video game sales data to identify t
 
 Using **Microsoft Excel**, I performed data cleaning, data aggregation, exploratory data analysis (EDA), and data visualisation to transform raw sales data into meaningful insights.
 
-The project includes a consolidated Excel dashboard featuring six Key Performance Indicators (KPIs) and six visualisations, providing an overview of video game sales performance across different dimensions.
+The project features an interactive Excel dashboard containing six Key Performance Indicators (KPIs), six visualisations, and a Genre Slicer that allows users to dynamically explore sales performance across different game genres.
+
+The dashboard combines PivotTables, PivotCharts, and formula-linked helper ranges to provide interactive filtering across five of the six visualisations.
 
 ## 2. Dashboard Preview
 
@@ -24,12 +26,15 @@ The primary objectives of this project were to:
 - Identify the top 10 best-selling video game titles.
 - Compare global sales performance across different game genres.
 - Understand the distribution of sales across individual video game titles.
+- Introduce interactive filtering to explore sales performance by genre.
 
 ## 4. Dataset Overview
 
 The dataset used in this project is the **Video Game Sales dataset**, obtained from Kaggle.
 
 It contains historical video game sales information, including game titles, platforms, release years, genres, publishers, and regional sales figures.
+
+For this analysis, the dataset was filtered to include records published by **Activision**.
 
 ### Dataset Attributes
 
@@ -58,8 +63,11 @@ The following steps were performed:
 - Identified missing values across the dataset.
 - Found missing records in the `Year` and `Publisher` columns.
 - Removed records containing missing values in these two columns.
+- Filtered the dataset to include only games published by Activision.
 - Prepared the cleaned dataset for further analysis.
 - Used the cleaned dataset as the source for PivotTables and PivotCharts.
+
+After cleaning and filtering, the final dataset contained **952 Activision video game records**.
 
 The prepared dataset was subsequently used to generate summaries and visualisations in Excel.
 
@@ -69,11 +77,14 @@ The prepared dataset was subsequently used to generate summaries and visualisati
 |---|---|
 | Microsoft Excel | Data analysis and dashboard development |
 | PivotTables | Data aggregation and summarisation |
-| PivotCharts | Visual representation of analytical results |
+| PivotCharts | Interactive visual representation of analytical results |
+| Excel Slicer | Dynamic filtering of dashboard visualisations by genre |
+| Cell Referencing | Linking PivotTable results to helper ranges |
+| IF Function | Handling zero values and displaying clean chart data |
 | Conditional Formatting | Highlighting important values |
 | Sorting and Filtering | Organising and exploring data |
-| Histogram | Analysing the distribution of game sales |
 | Treemap Chart | Comparing sales contributions across genres |
+| Histogram | Analysing the distribution of game sales |
 
 ## 7. Key Performance Indicators (KPIs)
 
@@ -158,7 +169,45 @@ Before generating the histogram, sales were aggregated for individual game title
 
 This visualisation helps understand how frequently games fall within different sales ranges.
 
-## 9. Key Insights and Findings
+## 9. Interactive Dashboard & Slicer Implementation
+
+To improve dashboard functionality and user experience, an interactive **Genre Slicer** was introduced.
+
+The slicer allows users to filter the dashboard visualisations based on individual video game genres, making it easier to explore sales performance across different categories.
+
+### 9.1 Genre Slicer
+
+![Genre Slicer](Screenshots/Slicer.png)
+
+The Genre Slicer is connected to the relevant PivotTables, allowing users to dynamically filter the associated PivotCharts.
+
+Five out of the six dashboard visualisations respond to the slicer selection.
+
+### 9.2 PivotTable Mirroring Technique
+
+One of the challenges encountered during dashboard development was that Excel does not support creating standard PivotCharts directly from PivotTables for certain chart types, particularly Treemap and Histogram charts.
+
+To overcome this limitation, I implemented a **PivotTable Mirroring Technique**.
+
+The process involved:
+
+1. Creating separate helper ranges within the workbook.
+2. Referencing the relevant PivotTable cells using Excel formulas.
+3. Linking the helper ranges to the Treemap and Histogram charts.
+4. Using the `IF` function to suppress zero or empty values instead of displaying unnecessary entries.
+5. Allowing the helper ranges to update automatically whenever the connected PivotTables were filtered using the Genre Slicer.
+
+This approach allowed the Treemap and Histogram visualisations to respond dynamically to slicer selections without requiring them to be PivotCharts.
+
+### 9.3 Dashboard Interactivity
+
+By combining PivotTables, PivotCharts, Excel Slicers, and formula-linked helper ranges, the dashboard provides a more interactive way to explore video game sales data.
+
+Users can select different genres from the slicer and observe changes across the five connected visualisations.
+
+This implementation also demonstrates how Excel formulas can be used to extend the functionality of standard PivotTable-based dashboards.
+
+## 10. Key Insights and Findings
 
 The analysis provides a consolidated view of historical video game sales across geographical markets, gaming platforms, genres, and individual titles.
 
@@ -173,26 +222,22 @@ The six visualisations allow users to examine:
 
 The KPI summary also highlights the overall regional and global sales figures represented in the dataset.
 
-## 10. Conclusion
+The interactive Genre Slicer further allows users to explore these patterns by filtering the visualisations according to individual game genres.
 
-This project provided practical experience in using Microsoft Excel for data cleaning, aggregation, exploratory data analysis, and visualisation.
+## 11. Conclusion
 
-By working with PivotTables, PivotCharts, and different chart types, I was able to transform a raw video game sales dataset into a structured analytical dashboard.
+This project provided practical experience in using Microsoft Excel for data cleaning, aggregation, exploratory data analysis, and interactive visualisation.
 
-The project strengthened my understanding of data summarisation, identifying trends, comparing performance across different categories, and presenting analytical results through visualisations.
+By working with PivotTables, PivotCharts, Excel Slicers, and formula-linked helper ranges, I was able to transform a raw video game sales dataset into a structured and interactive analytical dashboard.
 
-## 11. Future Improvements
+An important part of this project was overcoming the limitations of standard PivotCharts by implementing a PivotTable mirroring technique, allowing chart types such as Treemap and Histogram to respond to interactive filtering.
 
-Potential improvements and extensions to this project include:
-
-- Introducing interactive slicers for more dynamic dashboard filtering.
-- Recreating the dashboard using Microsoft Power BI.
-- Performing deeper analysis of platform and genre trends.
-- Exploring predictive modelling techniques to analyse future sales patterns.
+Overall, the project strengthened my understanding of data summarisation, analytical techniques, Excel formulas, interactive dashboard development, and presenting analytical results through visualisations.
 
 ---
 
 **Project:** Activision Video Game Sales Analysis & Excel Dashboard  
 **Tool:** Microsoft Excel  
 **Domain:** Data Analytics  
-**Dataset:** Kaggle – Video Game Sales
+**Dataset:** Kaggle – Video Game Sales  
+**Key Features:** PivotTables, PivotCharts, Genre Slicer, Interactive Dashboard
