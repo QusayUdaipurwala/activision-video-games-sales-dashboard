@@ -14,7 +14,7 @@ The dashboard combines PivotTables, PivotCharts, and formula-linked helper range
 
 The following dashboard presents the key metrics and visualisations developed during the analysis.
 
-![Activision Video Game Sales Dashboard](Screenshots/Dashboard.png)
+![Activision Video Game Sales Dashboard](Screenshots/Dashboard1.png)
 
 ## 3. Project Objectives
 
